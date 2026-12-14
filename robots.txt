@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /free/
+Disallow: /courses/
+Disallow: /faq/
+Sitemap: https://monkeeclips.shop/sitemap.xml
